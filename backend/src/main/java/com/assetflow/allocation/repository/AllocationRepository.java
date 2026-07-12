@@ -1,5 +1,6 @@
 package com.assetflow.allocation.repository;
 
+<<<<<<< HEAD
 import com.assetflow.allocation.entity.Allocation;
 import org.springframework.data.jpa.repository.JpaRepository;
 
@@ -11,4 +12,12 @@ import org.springframework.data.jpa.repository.JpaRepository;
  * </p>
  */
 public interface AllocationRepository extends JpaRepository<Allocation, Long> {
+=======
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.assetflow.allocation.entity.Allocation;
+
+public interface AllocationRepository extends JpaRepository<Allocation, Long> {
+
+>>>>>>> main
 }

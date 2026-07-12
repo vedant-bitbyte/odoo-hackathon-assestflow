@@ -1,5 +1,6 @@
 package com.assetflow.booking.repository;
 
+<<<<<<< HEAD
 import com.assetflow.booking.entity.Booking;
 import org.springframework.data.jpa.repository.JpaRepository;
 
@@ -11,4 +12,12 @@ import org.springframework.data.jpa.repository.JpaRepository;
  * </p>
  */
 public interface BookingRepository extends JpaRepository<Booking, Long> {
+=======
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.assetflow.booking.entity.Booking;
+
+public interface BookingRepository extends JpaRepository<Booking, Long> {
+
+>>>>>>> main
 }
