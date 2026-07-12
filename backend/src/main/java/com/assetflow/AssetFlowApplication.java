@@ -1,13 +1,13 @@
-package com.assestflow;
+package com.assetflow;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BackendApplication {
+public class AssetFlowApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(BackendApplication.class, args);
+		SpringApplication.run(AssetFlowApplication.class, args);
 	}
 
 }
